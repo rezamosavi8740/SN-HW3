@@ -1,0 +1,8 @@
+network_a.csv: balanced=True | supernodes=3 | neg_edges=2 | conflict=None
+network_b.csv: balanced=False | supernodes=3 | neg_edges=2 | conflict=(0, 14)
+network_c.csv: balanced=False | supernodes=3 | neg_edges=3 | conflict=(1, 2)
+network_d.csv: balanced=False | supernodes=5 | neg_edges=4 | conflict=(3, 13)
+network_e.csv: balanced=False | supernodes=2 | neg_edges=1 | conflict=(18, 25)
+network_f.csv: balanced=True | supernodes=3 | neg_edges=2 | conflict=None
+network_g.csv: balanced=False | supernodes=3 | neg_edges=2 | conflict=(1, 21)
+network_h.csv: balanced=True | supernodes=5 | neg_edges=4 | conflict=None

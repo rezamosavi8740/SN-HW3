@@ -1,0 +1,9 @@
+file,nodes,edges,supernodes,reduced_edges(neg-only),balanced?,conflict_edge
+network_a.csv,35,128,3,2,True,
+network_b.csv,38,141,3,2,False,"(0, 14)"
+network_c.csv,35,129,3,3,False,"(1, 2)"
+network_d.csv,29,81,5,4,False,"(3, 13)"
+network_e.csv,30,91,2,1,False,"(18, 25)"
+network_f.csv,34,115,3,2,True,
+network_g.csv,23,56,3,2,False,"(1, 21)"
+network_h.csv,30,83,5,4,True,
