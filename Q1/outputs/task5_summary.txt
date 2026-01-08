@@ -1,0 +1,7 @@
+Nodes=200, Edges(original)=820
+Two-step paths=3277
+Transitive triples=70
+Missing triples=3207
+Transitivity ratio=0.021361
+Edges added (minimal transitive closure)=37991
+Total edges after add=38811
