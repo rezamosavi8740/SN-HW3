@@ -1,0 +1,4 @@
+Task1 (Correct): Nodes=50, Edges=224
+Known + edges=70, Known - edges=65, Unknown edges=89
+Positive supernodes: k=8
+Supernode sizes: 0:32, 1:9, 2:2, 3:1, 4:2, 5:2, 6:1, 7:1
