@@ -1,0 +1,1 @@
+Random clustering: LI=49.500, P(+=between)=82, N(-=within)=17, alpha=0.5
